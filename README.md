@@ -36,6 +36,12 @@ A curated, practical comparison of free browser-based **cross stitch pattern gen
 ### 4. Stitch Fiddle — Best Multi-Craft Workspace
 - **Best when:** You also design crochet, knitting, or beadwork charts and want cloud-saved projects across devices.
 
+### 5. [Z-AX Cross Stitch Calculators](https://z-ax.com/crossstitch/tools/): Fabric Size & Floss Estimates
+- **Best when:** You already have a pattern and need to know how much fabric to cut and how many skeins to buy.
+- **[Fabric Size Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-fabric-size-calculator/):** stitch count + fabric count (Aida, evenweave over 2) + margin gives the finished design size and the piece to cut, in inches and centimetres.
+- **[Floss Calculator](https://z-ax.com/crossstitch/tools/cross-stitch-floss-calculator/):** estimates DMC or Anchor skeins per colour from stitch count, fabric count, number of strands and a waste allowance.
+- **Pricing:** Free, no sign-up, runs in the browser (calculators only, no pattern generation).
+
 ---
 
 ## How to Choose the Right Cross Stitch Tool (FAQ)
