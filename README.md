@@ -14,6 +14,7 @@ A curated, practical comparison of free browser-based **cross stitch pattern gen
 | **FlossCross** | Full manual pixel/stitch chart editor & backstitching | Yes | Basic | Yes | No | Free | Yes |
 | **Pic2Pat** | Classic photo-to-PDF cross stitch conversion | Yes | No | Yes | No | Free | Server-side |
 | **Stitch Fiddle** | Multi-craft charts (cross stitch, crochet, knitting) | Yes | Limited on free tier | Yes | Optional / Required for save | Freemium | Cloud |
+| **[Pixelnit](https://pixelnit.com/cross-stitch)** | Local photo-to-pattern B&W symbol charts & tiled A4 PDFs | Yes | No | Yes (454 approx. DMC) | No | Free | Yes (private, no upload) |
 
 ---
 
@@ -35,6 +36,10 @@ A curated, practical comparison of free browser-based **cross stitch pattern gen
 
 ### 4. Stitch Fiddle — Best Multi-Craft Workspace
 - **Best when:** You also design crochet, knitting, or beadwork charts and want cloud-saved projects across devices.
+
+### 5. [Pixelnit](https://pixelnit.com/cross-stitch) — Local Photo-to-Pattern B&W Symbol Charts & Tiled A4 PDF
+- **URL:** https://pixelnit.com/cross-stitch
+- **Best when:** You want a quick, no-sign-up photo-to-cross-stitch converter that runs locally in browser memory (zero image uploads) and exports printable black-and-white symbol charts with red center arrows, 454 approximate DMC shades, Aida finished sizes, and multi-page tiled A4 PDF or PNG files.
 
 ---
 
